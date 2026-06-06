@@ -1,0 +1,7 @@
+interface:
+  display_name: "Research Paper Spine Analyzer"
+  short_description: "Paper logic maps with formulas"
+  default_prompt: "Use $research-paper-spine-analyzer to analyze this paper's gap, logic spine, formulas, model, constraints, results, and limitations."
+
+policy:
+  allow_implicit_invocation: true
